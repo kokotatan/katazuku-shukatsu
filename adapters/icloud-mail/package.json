@@ -9,7 +9,7 @@
   "engines": { "node": ">=24 <25" },
   "dependencies": {
     "imapflow": "^2.9.1",
-    "mailparser": "^3.14.1",
+    "mailparser": "^3.15.12",
     "nodemailer": "^10.3.1"
   }
 }
